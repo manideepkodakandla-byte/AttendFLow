@@ -1,0 +1,11 @@
+# Frontend ignores
+**/node_modules/
+**/dist/
+**/.env.local
+
+# Backend ignores
+**/target/
+**/*.class
+**/.idea/
+**/.vscode/
+**/bin/
